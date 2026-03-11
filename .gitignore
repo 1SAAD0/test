@@ -1,0 +1,14 @@
+.env
+
+.idea/ 
+.pytest_cache/
+__pycache__/
+*__pycache__/
+echo __pycache__/
+echo *.pyc 
+echo *.pyo 
+echo *.pyd 
+echo venv/ 
+echo .env 
+echo .idea/ 
+
